@@ -1,0 +1,56 @@
+paper	declaration	status	scope	comparator
+Theorem 1	BallRigidity.all_results	PROVED GIVEN DLMK_Kissing24	LocalLaw e. Global tolerance 0 < e ≤ 1 on absolute errors from 2 of squared first and twenty-fourth neighbor distances, counting other occurrences. For every smooth complex test supported compactly inside the radius-(1−δ) frequency ball, the Fourier sum in cycles converges to half its value at zero. Rigidity at δ=0, and uniform sharp coefficient 12 for sufficiently small 0 < δ < 1.	yes
+Theorem 2	BallRigidity.all_results	PROVED GIVEN DLMK_Kissing24	OneBall e r. Translation boundedness, the normalized unit gap of Theorem 1 and the same neighbor test at tolerance e for all sites in one ball of radius r > 0 imply congruence to D₄. Neighbors outside the ball count.	yes
+Theorem 3	BallRigidity.all_results	PROVED GIVEN DLMK_Kissing24	RecurringLaw e r. For fixed S ≥ r+1 every radius-S ball contains a radius-(r+1) ball with Theorem 1 neighbor tolerance e/2. Half-density Gaussian comparison for 0 < a ≤ a₀(S) with periodic equality rigidity.	yes
+Corollary 4	BallRigidity.all_results	PROVED GIVEN DLMK_Kissing24 and GoelComparison	SeparationLaw b R for shared 0 < b < 1 and R>0. Translation boundedness, normalized unit gap and separation √2−b of all distinct occurrences in one radius-R ball imply rigidity. Global separation gives sharp control for small 0 < δ < 1. At half-density, if every radius-S ball contains a radius-(R+1) ball at separation √2−b/2 for fixed S ≥ R+1, Gaussian comparison with periodic equality rigidity follows for 0 < a ≤ a₀(S).	yes
+Theorem 5	BallRigidity.all_results	PROVED GIVEN DLMK_Kissing24 and GoelComparison	ExponentialLaw. At centered density 1/2 for a>0 and large T=π²/a, S=exp(κT) for some absolute κ>0. Every radius-S ball contains a tested ball, or one tested ball exists and a full-rank period cell has at most S occurrences. The test at radius max(r,R)+6 uses Theorem 1 neighbor tolerance e/4 or separation √2−b/4 between all distinct occurrences inside. Gaussian comparison includes periodic equality rigidity.	yes
+Near-unit gaps	BallRigidity.all_results	PROVED GIVEN DLMK_Kissing24 and GoelComparison	NearLaw. Translation boundedness, normalized gap of radius 1−δ for small 0 < δ < 1 and one radius-max(r,R)+6 ball with Theorem 1 neighbor tolerance e/4 or internal separation √2−b/4 of all distinct occurrences give the sharp uniform coefficient 12.	yes
+Theorem 1 sharpness	BallRigidity.lattice_witness	PROVED	For 0 < s ≤ 1/20 a one-site lattice has the normalized gap identity of Theorem 1 on the open ball of radius 1−s and exact squared-distance error 2(1+s)⁶−2.	yes
+I	BallRigidity.sharp_local	PROVED GIVEN DLMK_Kissing24	Theorem 1 for a positive global tolerance at most one	no
+I	BallRigidity.sharp_lattice	PROVED	Failure of smaller coefficients for every positive global neighbor tolerance	no
+I	BallRigidity.kissing_from_unit	PROVED GIVEN DLMK_Kissing24	From the 24-point unit-sphere input to the scaled shell statement, including exclusion of larger codes	no
+I	BallRigidity.gap_limit	PROVED	Gaps with deficits tending to zero give a subsequential translation-bounded unit-gap limit	no
+I	BallRigidity.window_match	PROVED	Under vague convergence, eventual two-sided matching on each fixed window at every positive tolerance	no
+I	BallRigidity.gap_window_bound	PROVED	Uniform counts on translated radius-three balls at gap radius at least one half	no
+I	BallRigidity.inward_moment	PROVED	One-sided moment inequality for unit v, 0 < h ≤ 1/10 and 0 ≤ δ ≤ h, given Gap X δ and a smooth probe supported in the closed h-ball, value one at zero and nonnegative Fourier transform	no
+I	BallRigidity.shell_bound	PROVED	Symmetric matrix with trace and dual-frequency bounds gives two-sided quadratic bounds on the first shell	no
+I	BallRigidity.edge_recovery	PROVED	Normalized chart and scaled probe at S=2^N ≥ 10 with 0 < e ≤ a, 0 ≤ δ ≤ e, 1/S² ≤ e and eS ≤ a give the finite-scale edge estimate	no
+I	BallRigidity.sharp_ratio	PROVED GIVEN DLMK_Kissing24	For nonnegative deficits and positive exact errors e tending to zero, any finite limit of δ/e is at least 1/12	no
+II	BallRigidity.one_regular_ball	PROVED GIVEN DLMK_Kissing24	Theorems 1 and 2 with the same tolerance	no
+II	BallRigidity.half_space	PROVED GIVEN DLMK_Kissing24	Rigidity from a regular open half-space, translation boundedness and the unit gap	no
+II	BallRigidity.one_ball_of_half	PROVED	Reduction to global rigidity and rigidity in an open half-space at the same tolerance	no
+II	BallRigidity.forward_matching	PROVED	LocalLaw at 0 < e ≤ 1, unit gap and an e-regular half-space give deep two-sided matching at each fixed size and positive tolerance	no
+II	BallRigidity.uniform_tails	PROVED	Unit-gap weighted counts at S ≥ 1 and weighted tails at R ≥ 1 with a majorant and a finite window covering the open radius-R/32 ball about the observation center	no
+II	BallRigidity.MatchedWindow.exists_match	PROVED	Finite matching in a buffered window for R ≥ 32, neighbor tolerance one and a standard-lattice fit at 0 < η ≤ 1/8	no
+II	BallRigidity.Sample.recovery_exists	PROVED	A normalized probe estimates displacement at the unique zero label for directions and displacements of norm at most one. Sample.Good bounds energy and the Fourier residual at every dyadic scale through J with N ≤ J.	no
+II	BallRigidity.MatchedWindow.segment_bound	PROVED	Longitudinal control in the inner half of a unit-gap matched window for R ≥ 32, S ≥ 10 and 0 ≤ η ≤ 1 under the stated probe and weight bounds	no
+II	BallRigidity.squared_control	PROVED	Squared-distance control for sufficiently large k inside the inner half of a matched unit-gap window at the prescribed scales	no
+II	BallRigidity.improves_standard	PROVED	Improved fit for sufficiently large k in the inner eighth of a unit-gap window with neighbor tolerance one and a standard-lattice fit	no
+II	BallRigidity.aligned_of_improvement	PROVED	LocalLaw at 0 < e ≤ 1, the unit gap, an e-regular half-space and the improvement estimate give a single limiting rigid copy	no
+II	BallRigidity.fixed_rigidity	PROVED	The unit gap, regularity on a shifted half-space and quantitative deep matching to the fixed lattice imply rigidity	no
+II	BallRigidity.comb_complete	PROVED	A unit-gap configuration supported in D₄ has every label exactly once	no
+II	BallRigidity.coercive_cone	PROVED	Inward phase combination controlling squared distance to D₄ for every unit normal	no
+II	BallRigidity.time_exists	PROVED	One-sided frequency profile with positive real derivative for t ≤ 1	no
+II	BallRigidity.screen_exists	PROVED	Nonnegative bandlimited spatial envelope with controlled first and second derivatives	no
+II	BallRigidity.Frame.positive	PROVED	For unit n and a nearest-label displacement, a lower bound in the radius-R ball and error control throughout the half-space with ⟨n,x⟩ ≤ R, for P ≥ 1 and R ≥ 2	no
+II	BallRigidity.Frame.control	PROVED	Bound on the summed real signal after the imaginary label correction	no
+II	BallRigidity.Frame.flux	PROVED	From the positivity, remainder and sum estimates to a uniform ball estimate	no
+II	BallRigidity.Fixed.rigid_of_flux	PROVED	Iteration of the uniform ball estimate with the deep matching bound	no
+III	BallRigidity.recurring_balls	PROVED GIVEN DLMK_Kissing24	Theorems 1 to 3 with shared constants	no
+III	FourierGaps.gap_reduction	PROVED	For half-density classes with rigid translation-bounded unit-gap limits of translates, comparison holds for large indices and all sufficiently small positive parameters, including periodic equality rigidity	no
+III	BallRigidity.recurring_of_one_ball	PROVED	Fixed recurrence comparison given one-ball rigidity for 0 < e ≤ 1	no
+III	BallRigidity.sparse_recurrence	PROVED	For an integer N ≥ 1 and r > 0, fewer than N⁴ exceptional sites in every radius-5rN ball give recurrence of radius-r windows	no
+III	BallRigidity.support_recurrence	PROVED	The local one-sided support bound gives recurrence at T+2r for 0 < 4r < T, R > 16T and H(s) < T/4 on [T/2,2T]	no
+III	BallRigidity.slab_support	PROVED	Exceptional sites lying between two fixed parallel hyperplanes satisfy the support condition with the slab width for any positive radius	no
+III	BallRigidity.frontier_support	PROVED	Exceptional sites on the frontier of a closed convex set satisfy the support condition with zero function at every positive radius	no
+III	BallRigidity.exceptional_energy	PROVED GIVEN DLMK_Kissing24	Both sufficient conditions after Theorem 3, with the Gaussian threshold chosen uniformly in the competitor	no
+IV	BallRigidity.gap_density	PROVED	The normalized exact gap determines centered half-density	no
+IV	BallRigidity.steep_rescale	PROVED GIVEN GoelComparison	Rescale the steep Gaussian lower bound for exp(−ad²) at distance d from density 1/8 and parameter a/2 to density 1/2 and parameter a for simple configurations	no
+IV	BallRigidity.exact_separated	PROVED	Given one-ball rigidity at e>0, the scaled kissing theorem and the steep comparison, global separation by √2 and unit gap imply rigidity at half-density with translation boundedness	no
+IV	BallRigidity.separation_of_global	PROVED	Passage from global exact separation rigidity to a uniform one-ball result and a near-gap estimate	no
+V	BallRigidity.exponential_of_rigidity	PROVED	Exponential comparison given both one-ball laws, 0 < e ≤ 1 and positive r,b,R	no
+V	BallRigidity.finite_detection	PROVED	With positive cube tolerance, the detecting family and both one-ball laws give finite detection on the periodic half-density local copies in DetectAt	no
+V	BallRigidity.observed_decay	PROVED	Exponential bound at a fixed finite probe count for the periodic estimate	no
+V	BallRigidity.near_of_one_ball	PROVED	Deduction from both one-ball laws and the local estimate, including sharpness	no
+Examples	BallRigidity.reference_windows	PROVED	The checkerboard realizes both window tests at every center, both recurrence alternatives for large radii, exact gap and half-density	no
+Examples	BallRigidity.reference_rows	PROVED	Convergence of both reference Gaussian series for all positive parameters	no

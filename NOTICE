@@ -1,0 +1,24 @@
+The Torquato–Stillinger (2008) 4D Gaussian Crystallization Conjecture Holds at High Density for Structured Non-Lattice Classes
+Version 1. Third-party attribution and origin of shared auxiliary Lean developments.
+
+Copyright (C) Dave Goel 2026--now. All rights reserved.
+
+Third-party Apache-2.0 component (Part III):
+The file lean/part3_vector_colorings/Annular/BochnerBase.lean adapts
+QuantumSystem/ForMathlib/MeasureTheory/Measure/CharacteristicFunction/Bochner.lean
+from https://github.com/kencyke/quantum-system at revision
+c6749ce81d7e92aa59e1bc1a9207b84827db7dd7. It is based on the work at
+https://github.com/mrdouglasny/bochner. Copyright (c) 2026 Michael R. Douglas.
+Authors of the upstream file are Michael R. Douglas and Keisuke Suzuki.
+The file header lists the changes for this library. The reference there
+to the upstream LICENSE means the Apache License, Version 2.0. Its full
+text is included here in third_party/Apache-2.0.txt.
+
+Shared prior developments by Dave Goel:
+Parts I, II, V, and VI incorporate supporting lattice, matching, cell, and
+auxiliary kernel lemmas from Dave Goel's Lean development for "A common
+neighborhood for local universal optimality of the four-dimensional
+checkerboard lattice", reorganized and restricted to the local results used
+in each part.
+
+Lean and Mathlib are dependencies and retain their own licenses.

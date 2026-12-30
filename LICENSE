@@ -1,0 +1,8 @@
+Copyright (C) Dave Goel 2026--now. All rights reserved for new Lean work and documentation.
+
+The manuscript has separate terms. Existing grants for prior material and
+third-party licenses are unaffected.
+
+The port in lean/part3_vector_colorings/Annular/BochnerBase.lean retains its
+Apache-2.0 license. The license text is in third_party/Apache-2.0.txt. See
+NOTICE for its source and the scope of the adaptation.

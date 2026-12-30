@@ -1,0 +1,75 @@
+paper	declaration	status	scope	comparator
+Theorem 1	Projected.theorem_one	PROVED	Locally finite occurrences at centered open-ball density 1/2. A common σ > 0 raises the indexing density bounds to (1+√3)/2 + σ for arbitrary points on parallel lines and 1 + σ for parallel planes with independent empty or single translated Bravais fibers. Uniform small displacements and small positive Gaussian parameters, with rigidity for periodic equality after displacement.	yes
+Theorem 2	Projected.theorem_two	PROVED	Locally finite occurrences at centered open-ball density 1/2, with orthonormal transverse coordinates. For finite or countable rows of arbitrary heights and shifts, repeated transverse positions are allowed. Every position occurrence carries one nonempty translated Bravais lattice of common area 2δ with 0 < δ ≤ 1 and covering radius at most C. The common step d satisfies 0 < δd ≤ 2−η with 0 < η < 2. Uniform bounds depend only on C and η. For integer heights with independent shifts, reciprocal steps in [24/25,1] and empty or single Bravais fibers the bounds are absolute. Both comparisons allow small displacements, with periodic equality rigidity for small positive parameters.	yes
+Theorem 3	Projected.theorem_three	PROVED	Locally finite occurrences at centered open-ball density 1/2. On planes of indexing density at most 1 + σ, independent empty, single Bravais, nonzero-period or line-grid alternatives. The period length is at most 4 + σ or the grid indexing density at most (1+√3)/2 + σ, respectively. One σ > 0 works throughout. Uniform small displacements and small positive parameters, with rigidity for periodic equality after displacement.	yes
+(A)	D4GaussianOptimality.summable_D4Nonzero_exp	PROVED	Convergence of the nonzero checkerboard sum for every positive Gaussian parameter	no
+(A)	FourierGaps.checkerboard_energy	PROVED	For every positive parameter, the lower limit of centered-ball ordered energy per occurrence on the checkerboard equals the sum over its nonzero vectors	no
+Displacements	FourierGaps.Config.Displaced.halfDensity	PROVED	Bounded displacements preserve centered half-density	no
+Inputs	FourierGaps.gap_reduction	PROVED	For half-density classes, rigidity of all translation-bounded unit-gap limits of translates implies uniform tail comparison. The unit gap means transform equal to half a point mass at zero on the open unit ball in cycles per unit length	no
+Inputs	FourierGaps.varying_classification	PROVED	Translation-bounded unit-gap stacks of parallel Bravais layers of common positive covolume below four	no
+I.1	Projected.lines_limit	PROVED	Persistence of the line lattice at a unit-gap limit	no
+I.1–2	Projected.small_cover	PROVED	Strip radius √(11/48) from squared covering bound 37/48 at reciprocal covolume at most one and minimum at least one	no
+I.2	Projected.small_line_combs	PROVED	Arithmetic progressions on every line in the translation-bounded unit-gap case through indexing density one	no
+I.3	Projected.small_lines_rigid	PROVED	Rigidity at the first closed threshold for translation-bounded unit-gap configurations	no
+I.3	Projected.dualPoint_covol	PROVED	The first harmonic distance bound, density relation and minimum bound force reciprocal covolume 1/√2 or 1 through indexing density one	no
+I.3	Projected.first_shell_unique	PROVED	Two admissible transverse points at the first harmonic differ by a vector of the transverse reciprocal lattice under the first indexing bound	no
+I.3 and V	Projected.axial_length	PROVED	Complete axial period group for translation-bounded unit-gap configurations with a given reciprocal frame up to the closed line threshold	no
+I.3	Projected.AxialLength.low	PROVED	Under the axial period and parity conclusions with δ ≤ 1 the primitive squared length 4δ² is two or four	no
+I.3	Projected.first_range	PROVED	Separate stability result for the first line range with a positive margin	no
+II.1–2	Projected.plane_closure	PROVED	A translated, translation-bounded unit-gap limit of the shrinking plane classes has a reduced transverse basis of area at most one and a Bravais fiber at every label	no
+II.2 (1)	Projected.exists_pair_rounding	PROVED	For an independent pair of area δ ≤ 1 and minimum at least one, integer rounding has squared error at most 1/(2(1+√(1−δ²)))	no
+IV.8 using II.2 (1)	Projected.plane_disk_gap	PROVED	For independent transverse coordinates of area δ ≤ 1, a unit gap gives a per-label disk gap with coefficient 1/(2δ) and squared radius 1−1/(2(1+√(1−δ²)))	no
+II.2 and IV.8	Projected.isLeast_plane_covering_radius	PROVED	The circumradius is the covering radius for a reduced independent pair with nonnegative inner product	no
+II.2–3	Projected.coset_parameters	PROVED	For a nonempty planar coset with a disk gap of positive squared radius M, the coefficient is the inverse area and nonzero reciprocal vectors have squared norm at least M	no
+II.3 (2)	Projected.atom_box_gap	PROVED	For nonzero horizontal frequency y in the Bravais system, the unit gap gives a normalized transverse atom test identity on the region of squared distance below 1−‖y‖²	no
+II.3 (3)	Projected.Box.inequality_three	PROVED	Strict numerical inequality for short labels	no
+II.3 (4)	Projected.BoxGap₂.arcBox	PROVED	Confinement of the one-dimensional slice spectra to the open middle halves	no
+II.4	Projected.ArcBox.intersection	PROVED	Intersection for two nonzero arrays satisfying the open middle-half condition	no
+II.4	Projected.ArcBox.character	PROVED	Character times a constant for unit-modulus arrays satisfying the same condition	no
+II.4	Projected.bravais_classification	PROVED	One lattice with no repetitions for translation-bounded unit-gap Bravais systems at the closed bound	no
+III.5	Projected.RowArray.limiting_rows	PROVED	Row array in the fixed-step limit with occurrences retained	no
+III.5	Projected.RowArray.Valid.transverse	PROVED	Transverse gap for the represented array in the translation-bounded unit-gap case	no
+III.5	Projected.RowArray.TransverseGap.weighted	PROVED	For d > 0 and q = 1/d ≤ 24/25 the transverse gap gives a zero-coefficient height gap of radius √(1−q²), with positive shift phase from harmonic −1	no
+III.6	Projected.Rows.affine	PROVED	A row system G with the unit gap, row signal and a Bravais lattice on every fiber admits an affine-row representation with parameter 1/G.b	no
+III.6	Projected.AffineRows.layers	PROVED	For u > 0 affine rows of parameter u give parallel three-dimensional Bravais layers of common covolume 2u	no
+III.5–6	Projected.fixed_limit	PROVED	Fixed-step limits with the unit gap and translation bound give a single lattice or affine rows of parameter at most two minus the fixed positive slack	no
+III.7	Projected.variable_limit	PROVED	For the integer-height class with reciprocal steps in [24/25,1], translated limits with the unit gap and translation bound admit affine rows of parameter one	no
+IV.8 and VI	Projected.mixed_closure	PROVED	At the closed thresholds every label of a translated limit with the unit gap and translation bound satisfies the allowed fiber predicate	no
+IV.8	Projected.plane_disk_gap_sharp	PROVED	For independent transverse coordinates and a unit gap, each fiber satisfies the test identity with coefficient 1/(2 area) on s² + t² < 1−R², where R is the triangle circumradius	no
+IV.8 (5) and VI.1–2	Projected.Mixed.fiber_rows	PROVED	Each non-Bravais label admits shifted rows of step 1/α and separation 1/k with αk = q and M ≤ k² ≤ 4M. Here q is the fiber density and M the squared horizontal gap radius	no
+IV.9 (6)	Projected.FiberRows.length_bounds	PROVED	Normal and axial frequency bounds in a non-Bravais row fiber with the disk and density estimates	no
+IV.9	Projected.Mixed.short_basis	PROVED	Given a non-Bravais label and a shifted-row witness, both squared transverse basis lengths belong to [1,1.02]	no
+IV.10 (7)	Projected.BoxGap₂.aperture_635	PROVED	At S = 0.635, a gap of squared radius 1−S gives slice half-width 0.17 and the open middle box for bounded arrays on the short transverse basis	no
+IV.10 (7)	Projected.BoxGap₂.aperture_537	PROVED	At S = 0.537, a gap of squared radius 1−S gives slice half-width 0.045 about 1/2 and the open middle box for bounded arrays on the short transverse basis	no
+IV.10	Projected.SliceArcs.triple_zero	PROVED	For three arrays with slice half-widths totaling less than 1/2, an identically zero product forces an identically zero factor	no
+IV.10	Projected.SliceArcs.finite_zero	PROVED	The zero-product assertion for any finite family of arrays with slice half-widths totaling less than 1/2	no
+IV.10	Projected.Mixed.detects_normal	PROVED	For each positive tolerance, two separately nonzero probes of slice half-width 0.17 give, at each label where both are nonzero, a saturated vector within that tolerance of k times the starting row fiber’s unit normal	no
+IV.10	Projected.Mixed.common_atom	PROVED	On a short basis, for a nonzero detected horizontal ν with ‖ν‖² < 0.537, test sums divided by fiber density equal the product test at ν times a unit phase depending only on the label, for all tests in one rectangle	no
+IV.10	Projected.Mixed.site_phase	PROVED	A unit phase in the local normalized test formula forces exp(−2πi ν·x) to equal that phase at every occurrence x in the fiber	no
+IV.10	Projected.Mixed.lines	PROVED	A non-Bravais label in the limiting mixed system implies containment in parallel lines of indexing density at most one	no
+V	Projected.SixExample.primitive	PROVED	Periods parallel to (2,1,1,0) in the checkerboard are its integer multiples	no
+V	Projected.SixExample.projection	PROVED	The perpendicular projection of the checkerboard has covolume 2/√6	no
+V	Projected.checkerboard_lines_six	PROVED	The checkerboard admits a line indexing of density at most √6/2	no
+V	Projected.AxialLength.high	PROVED	Under the axial period and parity conclusions, 1 < δ ≤ (1+√3)/2 forces primitive squared length 4δ² = 6	no
+V (9)	Projected.comb_boxGap	PROVED	Harmonic constraints on the transverse spectrum for combs	no
+V.1 (10)	Projected.BoxGap₃.character	PROVED	Successive projection criterion in rank three	no
+V.1 (10)	Projected.Rank.Gap.character_of_min	PROVED	Any positive finite rank in basis coordinates with the stated Gram–Schmidt bound, spectral exclusion on product tests and unit modulus	no
+V.2	Projected.TwoHarmonics.two_harmonic_exclusion	PROVED	Exclusion estimate using two harmonics in small sections	no
+V.2	Projected.triangular_hole_iff	PROVED	Deep holes in the unit triangular plane for a basis at angle 60 degrees	no
+V.2	Projected.triangularHole_sub_neg_order	PROVED	The difference of the two hole classes has order three	no
+V.2–3	Projected.Reduced.phase	PROVED	Phase criterion above one through the closed line threshold	no
+V.3	Projected.Reduced.cover_cases	PROVED	Strict covering or the critical length data for a reduced frame	no
+V.3 after (12)	Projected.deep_unique	PROVED	For squared orthogonalized lengths 1,1,z with z > 0, all points in the lattice span at squared distance at least 1/2+z/4 from every lattice point agree modulo the lattice	no
+V.3 after (12)	Projected.deep_order_two	PROVED	For squared orthogonalized lengths 1,1,z with z > 0, doubling any point in the lattice span at squared distance at least 1/2+z/4 from every lattice point gives a lattice point	no
+V.3 after (12)	Projected.deep_aligned	PROVED	For squared orthogonalized lengths 1,1,z with z > 0, a point in the lattice span at squared distance at least 1/2+z/4 from every lattice point forces equality of the original and orthogonalized lattices	no
+V.4	Projected.endpoint_comb	PROVED	For a translation-bounded counting measure on the line whose transform on the open interval (−q/2,q/2) is q times the point mass at zero with q > 0, the occurrences form two translated combs of spacing 2/q, possibly coincident	no
+V.4	Projected.full_lines_rigid	PROVED	Translation-bounded unit-gap classification up to and including (1+√3)/2	no
+VI.1	Projected.DiskGap.grid_endpoint	PROVED	Opposite pairs or alternating quarter turns under the endpoint hypotheses	no
+VI.1	Projected.rows_of_alternating_twins	PROVED	Alternating endpoint twin pairs admit a shifted-row enumeration, constructed by exchanging the axes	no
+VI.2	Projected.period_test	PROVED	For translation-bounded heights p with mass 2Q at zero on (−1,1) and unit weights w giving zero transform on (−h,h), Q ≥ 1, h ≤ 1 and Q−h < 1/2, the two progressions of spacing 1/Q coincide with cancelling weights or have opposite w exp(−2πiξp) with abs(ξ) ≤ Q−h	no
+VI.2	Projected.rows_of_period	PROVED	Reduction of a short period to shifted rows using the endpoint grid result	no
+VI	Projected.enlarged_step	PROVED	Every relevant limit gives a single lattice or lines at indexing density at most one	no
+Examples	Projected.checkerboard_witness	PROVED	One half-density unit-gap configuration meeting the line, plane and both row conditions	no
+Examples	Projected.repeated_fixedRows_witness	PROVED	For C > 0 and 0 < η < 2 the two-copy period cell of volume four gives a half-density fixed-row example with δd = 2−η	no
+Examples	Projected.DoubledRows.unique_partner	PROVED	Each occurrence in a doubled-row configuration has exactly one different occurrence at the same position	no
+Examples	Projected.DoubledRows.repeated_transverse	PROVED	A fixed-row representation of a doubled-row configuration must use repeated transverse positions	no

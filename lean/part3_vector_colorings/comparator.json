@@ -1,0 +1,27 @@
+{
+  "challenge_module": "RegistryChallenge",
+  "solution_module": "RegistrySolution",
+  "definition_names": [],
+  "theorem_names": [
+    "Annular.Paper.unit_gap",
+    "Annular.Paper.comparison",
+    "Annular.Paper.estimates",
+    "Annular.Paper.limiting_criterion",
+    "Annular.Paper.finite_cost",
+    "Annular.Paper.separation",
+    "Annular.Paper.four_colors",
+    "Annular.Paper.fractional_colors",
+    "Annular.Paper.probability",
+    "Annular.Paper.weights",
+    "Annular.Paper.normalization_at_one",
+    "Annular.Paper.lift_bound",
+    "Annular.Paper.lift_limit_bound",
+    "Annular.Paper.periodic_cost",
+    "Annular.Paper.reference_example"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

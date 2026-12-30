@@ -1,0 +1,19 @@
+{
+  "challenge_module": "RegistryChallenge",
+  "solution_module": "RegistrySolution",
+  "definition_names": [],
+  "theorem_names": [
+    "FourierGaps.high_density",
+    "FourierGaps.high_density_layers",
+    "FourierGaps.high_density_periods",
+    "FourierGaps.gap_reduction",
+    "FourierGaps.signed_estimate",
+    "FourierGaps.varying_classification",
+    "FourierGaps.period_classification"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

@@ -1,0 +1,146 @@
+paper	declaration	status	scope	comparator
+Theorem 1	FourierGaps.high_density	PROVED	Both half-density classes with small occurrence-wise displacements and small positive Gaussian parameter. Equality rigidity for periodic displaced configurations.	yes
+Theorem 1(2)	FourierGaps.high_density_periods	PROVED	Half-density, three independent periods of covolume at most twice the square root of six plus an absolute positive margin, small displacements and small positive parameter	yes
+Theorem 1(1)	FourierGaps.high_density_layers	PROVED	For each fixed 0 < U < 2, half-density stacks of parallel layers of common covolume 2u ≤ 2U, small displacements and small positive parameter	yes
+Theorem 2	FourierGaps.gap_reduction	PROVED	Uniform small-positive-parameter comparison on a tail of half-density classes given rigidity of their translation-bounded unit-gap limits of translates	yes
+Lemma (4)	FourierGaps.signed_estimate	PROVED	Periodic half-density configurations and large T. Signed row lower bound and rigidity when bad mass and strain both vanish at the supplied positive tolerance.	yes
+Proposition 3	FourierGaps.varying_classification	PROVED	Translation-bounded parallel layers of common positive covolume below four with the unit gap are rigid	yes
+Proposition 4	FourierGaps.period_classification	PROVED	Translation-bounded unit-gap configurations with three independent periods of covolume from four through twice the square root of six are rigid	yes
+1	FourierGaps.checkerboard_energy	PROVED	Reference row for positive Gaussian parameter	no
+1	FourierGaps.checkerboard_gap	PROVED	Unit gap means a point mass of weight one half at zero on the open unit ball in cycles per unit length	no
+1	FourierGaps.Config.Displaced.halfDensity	PROVED	Preservation under bounded displacements	no
+2	FourierGaps.residual_compact_growth	PROVED	Exponential growth on compact subsets of the open unit ball, with rate and threshold depending on the subset	no
+2.3 (2)	FourierGaps.affine_coercivity	PROVED	Summed first and second directional coefficients and the quadratic bound for real matrices	no
+3.3	FourierGaps.pressure_sum	PROVED	Radial derivative sum	no
+4	FourierGaps.gram_subsequence	PROVED	Compactness and Hilbert realization for countably indexed observations with uniform coordinatewise bounds	no
+4.1	FourierGaps.observation_split	PROVED	Additive and stationary approximations in a complete real Hilbert space with compatible shifts, centering and covariance	no
+4.2	FourierGaps.stationary_kernel	PROVED	Displacement inequality for stationary Hilbert fields	no
+3.1	FourierGaps.chartRigidity	PROVED	At sufficiently small positive tolerance, zero defect and zero strain force rigidity for periodic configurations of half-density	no
+3.3 (8)	FourierGaps.d4_reflection_recursion	PROVED	Exact recurrence on each shell given z(0) = 0, a common root value, invariance under signed coordinate permutations and the parallelogram identity with defect P	no
+4.2 (12)	FourierGaps.stationary_mean_e₂_24	PROVED	Stationary displacement field with opposite endpoints	no
+3.3 (8)	FourierGaps.ReflectionFormula.approx	PROVED	Propagation of a bounded parallelogram error	no
+3.1	FourierGaps.approx_star	PROVED	First shell for an occurrence placed in the unit cube by a good translate at positive tolerance at most 10⁻⁷	no
+3.1	FourierGaps.star_strain_bound	PROVED	Upper bound for strain of an occurrence in the good unit cube with small matching tolerance	no
+3.1	FourierGaps.Presentation.motif_average	PROVED	Unit-cube averaging at half-density for occurrence weights constant on motif orbits	no
+3.1	FourierGaps.Presentation.transport	PROVED	Double counting for period-equivariant transport with summable outgoing rows	no
+3.1	FourierGaps.Presentation.unclear_bound	PROVED	Mass near invisible occurrences, those lying in the unit cube of no good translate	no
+3.2	FourierGaps.fit_cell	PROVED	Polar fit for a cell under the half-diagonal and edge tolerance bounds	no
+3.3	FourierGaps.bad_pair_energy	PROVED	Per-site absolute interaction with invisible endpoints controlled by population-weighted bad mass	no
+3.1	FourierGaps.local_patch_of_match	PROVED	Local labeling from a good cube subject to the squared-edge-error bound	no
+3.1	FourierGaps.FittedStar.drift	PROVED	Existence of compatible neighboring frames with a drift bound for fitted stars	no
+3.2	FourierGaps.Patch.star_fit	PROVED	Fit the entire star using its local edge tolerance	no
+3.2	FourierGaps.Atlas.reach	PROVED	Existence and error control along root paths for each displacement vector under the stated local hypotheses	no
+3.1	FourierGaps.periodic_atlas	PROVED	Periodic choice of fitted frames	no
+3.1	FourierGaps.Atlas.reliable_link	PROVED	Reversible matching under visibility and accumulated-strain bounds at the given radius	no
+3.1	FourierGaps.Presentation.failure_cost	PROVED	Cost of failures of visibility or accumulated strain	no
+4.1	FourierGaps.Atlas.Link.increment	PROVED	Exact change of coordinates for linked labels at a reliable radius	no
+4.1	FourierGaps.Atlas.delta_relabel	PROVED	Equivariance under every lattice symmetry	no
+3.1	FourierGaps.Atlas.link_cover	PROVED	Coverage at a reliable radius	no
+3.2 (5)	FourierGaps.sampleError_square	PROVED	Second moment allowing additive bad mass	no
+3.2	FourierGaps.sampleError_cube	PROVED	Third moment with tolerance times strain and bad mass	no
+3.2	FourierGaps.Atlas.mean_volume	PROVED	Mean volume of the open simplices	no
+3.2 (7)	FourierGaps.sample_volume	PROVED	Sampled version of the volume inequality with displacements for missing links zeroed individually	no
+3.3	FourierGaps.Atlas.parallelogram	PROVED	Averaged error allows bad mass and matching tolerance times strain	no
+3.3	FourierGaps.increment_cost	PROVED	Complete signed row and unmatched interactions	no
+3.3	FourierGaps.sample_expansion	PROVED	Summable Taylor row and two-sided error bounded by a constant times tolerance times strain plus bad mass	no
+4.1	FourierGaps.sample_covariance	PROVED	Strain times absolute drift for any pair from the five measurement families, with constant depending on the observations, positions and shift	no
+4.1	FourierGaps.sample_moments	PROVED	Moment conditions on the five measurement families for the sampled field	no
+3.2 (6)	FourierGaps.cellD_observations	PROVED	Quadratic identity in Hilbert space	no
+3.3	FourierGaps.rough_from_charts	PROVED GIVEN MomentConstruction and RowComparison	Preliminary lower bound from moment and row hypotheses for the same chart family	no
+4.2	FourierGaps.strain_field_estimate	PROVED	Coercivity on the limiting observations under the stated covariance and symmetry hypotheses	no
+4.2	FourierGaps.normalized_field_lower	PROVED	Eventual positive lower bound for centered normalized fields with growth, covariance and symmetry conditions and T tending to infinity	no
+4.2	FourierGaps.positive_from_charts	PROVED GIVEN MomentConstruction and RowComparison	Eventual positive lower bound on signed excess per unit strain for periodic half-density sequences with positive strain, bad mass divided by strain tending to zero, positive tolerance tending to zero and T tending to infinity	no
+5.1	FourierGaps.periodicEnergy	PROVED	Positive-parameter Gaussian energy at half-density equals the average complete row minus the diagonal	no
+5.1	FourierGaps.packing	PROVED	Nonperiodic half-density improvements on arbitrarily large balls yield periodic approximations of exact density and local copies of translates with dilation near one outside a small exceptional fraction	no
+5.1	FourierGaps.collar	PROVED	Periodic and nonperiodic alternatives for a counterexample with normalized parameter at or above threshold	no
+5	FourierGaps.reduction_from_signed	PROVED GIVEN SignedEstimate	The hypothesis is proved by FourierGaps.signed_estimate.	no
+5.2	FourierGaps.periodicExpansions	PROVED	Unweighted residual-mode identity and Parseval identity integrated against the spatial weight for periodic half-density presentations	no
+5.2	FourierGaps.detectingProbes	PROVED	A sequence of periodic half-density configurations with sufficiently small errors on increasing initial test lists has a translation-bounded unit-gap subsequential limit	no
+5.2	FourierGaps.good_of_rigid_limit	PROVED	Eventual good matching at every fixed positive tolerance under vague convergence to a rigid limit	no
+6.1	FourierGaps.exact_comb	PROVED	A translation-bounded counting measure on the line with transform ρδ₀ on (−b,b), ρ > 0 and b > ρ/2, is a translated comb of spacing 1/ρ with single occurrences	no
+7.1	FourierGaps.Stack.single_heights	PROVED	One layer at each height of the progression	no
+6.2	FourierGaps.Line.Arc.character	PROVED	A centered spectral arc of half-width below one quarter and unit-modulus samples imply a pure phase	no
+7.1	FourierGaps.Progression.density_lower	PROVED	Lower bound on the height density	no
+7.1	FourierGaps.Progression.minimum_label	PROVED	Necessary length bound for a nonzero label under the unit gap	no
+7.2	FourierGaps.Progression.intersection	PROVED	Two horizontal labels occur together under the frequency inequality	no
+7.2	FourierGaps.Progression.no_holes	PROVED	A sufficiently short label occurs in every layer	no
+7.2	FourierGaps.Progression.short_phase	PROVED	A short common label has a pure phase	no
+6.3	FourierGaps.hermite_three	PROVED	Sharp three-dimensional bound	no
+6.3	FourierGaps.hermite_four	PROVED	Sharp four-dimensional bound	no
+6.3	FourierGaps.hermite_equality	PROVED	Dual of the extremal lattice	no
+7.1	FourierGaps.layer_poisson	PROVED	Poisson formula when at most one reciprocal label meets the nonvanishing cutoff	no
+7.1	FourierGaps.Stack.unweighted	PROVED	Gap of the height counting measure	no
+7.1, 8	FourierGaps.Stack.weighted	PROVED	Weighted gap at every nonzero horizontal frequency of norm below one cycle per unit length	no
+6.4	FourierGaps.first_lift_bound	PROVED	First lift inequality	no
+6.4	FourierGaps.second_lift_bound	PROVED	Second lift inequality	no
+7.2	FourierGaps.arc_no_holes	PROVED	Discrete consequence assuming two interpolation estimates. The classification uses cubic sampling instead.	no
+7.2	FourierGaps.Progression.minimum_lift	PROVED	No short nonzero vector in a coherent lift	no
+7.3	FourierGaps.initial_label	PROVED	First common generator with upper and lower bounds	no
+7.3	FourierGaps.NearShadow.common	PROVED	Common second generator by pairwise intersection	no
+7.4	FourierGaps.common_generators	PROVED	A common short generating basis from the initial label and progression hypotheses	no
+7.4	FourierGaps.Progression.second_area	PROVED	Lifted plane volume bound	no
+7.4	FourierGaps.Progression.rigid	PROVED GIVEN commonBasis	Recover the physical lattice given the progression and gap hypotheses and one short basis generating every label lattice	no
+7.5	FourierGaps.layerClosure	PROVED	Half-density stacks with common layer covolume at most 2U for fixed 0 < U < 2, with translated vague convergence to a translation-bounded unit-gap limit	no
+8.1	FourierGaps.Line.twin_heights	PROVED	Two progressions with multiplicities under translation boundedness, unit weights in modulus, both gap conditions and the radius restrictions	no
+8.2	FourierGaps.DoubleStack.short_coherent	PROVED	Distinct grids with u ≥ 2, translation boundedness and unit gap. Shared phase increment at nonzero reciprocal labels of squared length below 1 − u²/16.	no
+8.2	FourierGaps.DoubleStack.short_cancel	PROVED	Coincident grids with u ≥ 2, translation boundedness and unit gap. Opposite phases at nonzero reciprocal labels of squared length below 1 − u²/16.	no
+8.2	FourierGaps.DoubleStack.first_lower	PROVED	A short label cannot have a short double below the cutoff	no
+8.2	FourierGaps.DoubleStack.two_labels	PROVED	Two short independent labels and a reduced full basis	no
+8.3	FourierGaps.sign_order	PROVED	For a four-lattice of covolume 1/4, a normalized ambient multiplicative function taking value −1 on each nonzero lattice vector of length below one has order two on the lattice, with kernel of covolume 1/2 and minimum at least one	no
+8.3	FourierGaps.next_section	PROVED	Uniqueness for common central section, minimum at least one, covolume one half and common nonzero dual normal of length below two	no
+8.2	FourierGaps.no_second_impossible	PROVED	Scalar triangle area contradiction	no
+8.3	FourierGaps.DoubleStack.final_paired	PROVED	Last frequency for distinct grids given the signals on the first two generators of the reduced triple	no
+8.3	FourierGaps.DoubleStack.distinct	PROVED	Classification on distinct grids	no
+8.3	FourierGaps.DoubleStack.final_sign	PROVED	Sign for repeated grids given cancellation on the first two generators of the reduced triple	no
+8.3	FourierGaps.DoubleStack.repeated	PROVED	Classification on repeated grids	no
+8.3	FourierGaps.last_direction	PROVED	Both cases of the last reciprocal direction	no
+8.4	FourierGaps.periodClosure	PROVED	Half-density three-period approximants with shrinking excess margin and a translation-bounded unit-gap vague limit of translates	no
+8.4	FourierGaps.highDensity_of_classification	PROVED GIVEN GapReduction and both classifications and closure hypotheses	Conditional application	no
+3.1	FourierGaps.defect_integrable	PROVED	Integrability of the population-weighted defect over a fundamental period cell	no
+3.1	FourierGaps.strain_integrable	PROVED	Integrability of the strain statistic over a fundamental period cell	no
+1	FourierGaps.layer_witness	PROVED	Checkerboard in layerClass 1, witnessed by u = 1, with translation boundedness and unit gap	no
+1	FourierGaps.period_witness	PROVED	Checkerboard at the lower endpoint of Proposition 4 with translation boundedness and unit gap	no
+1	FourierGaps.shearedGrid_mem_layerClass	PROVED	For U ≥ 1/2, cubic layers at even heights with arbitrary one-parameter shears in the first coordinate by the second and arbitrary horizontal shifts	no
+1	FourierGaps.arbitrarily_small_displacements_destroy_layers	PROVED	Arbitrarily small displacements of some member of layerClass 1 destroy every layer decomposition. The construction moves only the checkerboard origin.	no
+1	FourierGaps.unrestricted_of_gap_rigidity	PROVED	Conditional consequence for all half-density configurations if all translation-bounded unit-gap configurations are rigid	no
+2	FourierGaps.periodic_signed_balls	PROVED	Centered-ball limit including the diagonal for real Schwartz kernels on periodic configurations of half-density	no
+2	FourierGaps.pressure_limit	PROVED	Explicit positive limit of the pressure as T tends to infinity	no
+2.2	FourierGaps.shifted_vectors	PROVED	Every nontrivial translate of the scaled checkerboard contains four independent vectors of length strictly below one	no
+2.2	FourierGaps.uniform_shifted_vectors	PROVED	Uniform squared-length margin and positive outer-product bound at positive distance from the scaled checkerboard	no
+2.2 (2a)	FourierGaps.shifted_shell_lower	PROVED	For T ≥ T₀, matrix bound using squared distance to the scaled checkerboard	no
+2.2 (2a)	FourierGaps.shiftedShellMoment_summable	PROVED	Absolute convergence of each shifted matrix entry for every positive parameter T	no
+2.2 (3)	FourierGaps.character_summable	PROVED	Absolute convergence for T > 0, every unitary lattice character and every complex displacement	no
+2.2 (3)	FourierGaps.character_bound	PROVED	Hermitian displacement bound for T ≥ T₀ and every unitary character on the lattice, in real and imaginary components	no
+4.1	FourierGaps.JointStationarity.allObservations	PROVED	Joint stationarity of the five measurement families implies that of all finite real linear observations annihilating translations and infinitesimal rotations in a complete real Hilbert space	no
+5.2 (14)	FourierGaps.pointwise_parseval_hasSum	PROVED	For a probe on a periodic configuration of half-density, pointwise Parseval with integrability and convergence of the mode series	no
+5.2 (14)	FourierGaps.pointwise_fourteen	PROVED	For periodic configurations of half-density, pointwise Parseval and exponential decay for a spatial Schwartz test with compact Fourier support in the open unit ball when J ≤ Cb and T is sufficiently large	no
+6.3	FourierGaps.hermite_three_attained	PROVED	The three-dimensional Hermite inequality is attained by the first three checkerboard generators	no
+6.3	FourierGaps.sharp_gram_attained	PROVED	The minimizing frame exampleFrame 1 attains equality in the determinant estimate	no
+6.3	FourierGaps.hermite_four_attained	PROVED	The checkerboard realizes equality in the four-dimensional bound	no
+6.3	FourierGaps.hermite_four_covol_one_max	PROVED	At covolume one the greatest shortest length is the fourth root of two and is attained	no
+7.5	FourierGaps.Layers.subseq_of_vague	PROVED	A nonempty vague limit of translated parallel stacks with bounded common covolumes has parallel layers and positive common covolume along a subsequence	no
+7.5	FourierGaps.sharpLayerClosure	PROVED	For an upper covolume bound below four, translation boundedness and unit gap force rigidity of the limit without density hypotheses on the approximants	no
+8.2	FourierGaps.DoubleStack.phase_bound	PROVED	Shared frequency with closed bound for distinct grids, translation boundedness, unit gap, u ≥ 2 and nonzero label of squared norm below 1 − u²/16	no
+8.3	FourierGaps.generated_by_shorts	PROVED	The lattice intersection with the real span of the short vectors is generated integrally by those vectors	no
+8.3	FourierGaps.lattice_character	PROVED	Every unitary lattice character on a full four-frame has a real frequency	no
+8.3	FourierGaps.character_kernel	PROVED	Unitary character on a lattice of covolume one quarter taking value minus one on all shorts has order two and kernel congruent to the dual checkerboard	no
+3.2 (7)	FourierGaps.truncated_volume	PROVED	At small positive tolerance, periodic atlas volume bound using Reliable to zero the whole cell on failure and to truncate the root separately	no
+6.2	FourierGaps.Line.ArcAt.character_in_arc	PROVED	For a unit-modulus sequence whose spectrum is supported in any closed arc of length below half a period, the pure mode has a frequency in that arc	no
+8.3	FourierGaps.Line.single_wave_bounded	PROVED	A bounded sequence with spectrum supported on a single residue class of frequencies is a single mode	no
+1	FourierGaps.exists_threePeriods_not_periodic	PROVED	Half-density stack with three independent periods of covolume one and no fourth independent period	no
+2.3	FourierGaps.hasFDerivAt_affineEnergy	PROVED	Fréchet derivative of the affine lattice energy at the identity for large T	no
+2	FourierGaps.kernel_convergence	PROVED	Convergence in the Schwartz topology to the inverse transform of the limiting profile, with the real part taken	no
+2	FourierGaps.fourier_limitingKernel	PROVED	The limiting real kernel has the asserted Fourier transform	no
+2	FourierGaps.limitingKernel_radial	PROVED	Radiality of the limiting real kernel	no
+2.2 (3)	FourierGaps.hermitian_displacement	PROVED	For T ≥ T₀, absolute summability and the displacement inequality for every complex four-vector and unitary lattice character	no
+2.3, 4.2	FourierGaps.kernel_limit	PROVED	Schwartz and pressure limits, summed first-variation identity and both coercivity inequalities for the limiting kernel	no
+3.3	FourierGaps.signedProfile_rapid_decay	PROVED	For T ≥ T₀, all scalar-profile derivatives decay rapidly and uniformly on every positive half-line bounded away from zero	no
+3.1	FourierGaps.Presentation.core_strain	PROVED	Site mean with discarded sites contributing zero is at most twice the good-cube strain	no
+3.1	FourierGaps.Presentation.outside_core	PROVED	The discarded fraction is at most six times the population-weighted bad mass	no
+3.1	FourierGaps.Atlas.core_missing_mass	PROVED	For R ≥ 1 and 10^12 (8θ) R² ≤ 1, the mass lacking simultaneous links is at most a constant times R⁴ times bad mass	no
+3.2 (5)	FourierGaps.Atlas.coreMax_square	PROVED	For D ≥ 1, the mean square maximum with the entire patch zeroed unless CoreReady is bounded by a polynomial in D times strain alone	no
+3.2	FourierGaps.Atlas.coreMax_cube	PROVED	For D ≥ 1, the mean cube maximum with the same CoreReady test is bounded by a polynomial in D times tolerance times strain	no
+3.3 (8)	FourierGaps.Atlas.truncated_reflection	PROVED	Bad-mass-only error with CoreReady truncations when 10^12 (8θ) [30(1+‖v‖)]² ≤ 1	no
+3.3 (8)	FourierGaps.Atlas.core_correction	PROVED	Reflection correction controlled by a polynomial times strain, without a radius-dependent tolerance bound	no
+4.1	FourierGaps.Atlas.full_symmetry	PROVED	Simultaneous componentwise symmetry of sampled joint second moments under norm-preserving lattice automorphisms	no
+4.1	FourierGaps.GramConverges.sampledCharts_full_symmetry	PROVED	The full joint second-moment symmetry passes to every Gram limit of the sampled chart family	no

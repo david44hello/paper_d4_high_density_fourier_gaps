@@ -1,0 +1,8 @@
+# What the audit checks
+Version 1.00. Reading the two comparison targets and the library dependencies.
+
+The [map](CLAIM_MAP.tsv) gives one row for each headline conclusion. Six rows point to the corresponding clauses of `BallRigidity.all_results`, which uses the same constants across the results. The other comparison target, `BallRigidity.lattice_witness`, gives the explicit sharpness construction. Additional rows identify proved supporting statements and consequences. A row marked PROVED records the actual Lean implication, including all of its hypotheses. PROVED GIVEN names a cited input. Read the [guide](WHAT_TO_READ.md) for where the outside inputs enter and how the auxiliary hypotheses are supplied.
+
+The [kernel dependency table](AUDIT.md) counts distinct declarations separately from map rows. The three permitted axioms are propositional extensionality, classical choice and soundness of quotient equality. A printed axiom list does not show the hypotheses of a theorem. The solution declares no new axioms. It does not import [RegistryChallenge](RegistryChallenge.lean), where the two open bodies are intentional.
+
+`scripts/check.sh` verifies the selected statement hashes, scans the Lean sources, builds the solution and runs [PrintAxioms](PrintAxioms.lean) and the mapped audit. Run `python3 -B scripts/audit.py --markdown` after building to regenerate the table. Comparator checks agreement of the elaborated statements and their dependencies. Additional kernels, including nanoda, check exported proof terms. None of these automatic checks decides whether the statements faithfully represent the paper.

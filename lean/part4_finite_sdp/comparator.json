@@ -1,0 +1,22 @@
+{
+  "challenge_module": "RegistryChallenge",
+  "solution_module": "RegistrySolution",
+  "definition_names": [],
+  "theorem_names": [
+    "CheckerboardWeights.Paper.theorem1",
+    "CheckerboardWeights.Paper.section2_proposition",
+    "CheckerboardWeights.Paper.section2_quantitative_variant",
+    "CheckerboardWeights.Paper.theorem2",
+    "CheckerboardWeights.Paper.section4_proposition",
+    "CheckerboardWeights.Paper.section5_proposition",
+    "CheckerboardWeights.Paper.theorem3",
+    "CheckerboardWeights.Paper.section1_accepted_example",
+    "CheckerboardWeights.Paper.section1_clique_obstruction",
+    "CheckerboardWeights.Paper.witness_basic_objects"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
